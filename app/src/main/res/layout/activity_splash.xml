@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_green"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/space_32">
+
+    <FrameLayout
+        android:layout_width="148dp"
+        android:layout_height="148dp"
+        android:background="@drawable/bg_logo_frame"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/ivSplashLogo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/app_full_name"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo_rmpt" />
+    </FrameLayout>
+
+    <TextView
+        style="@style/RMPT.Text.PageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_24"
+        android:gravity="center"
+        android:text="@string/app_full_name"
+        android:textColor="@color/rmpt_white" />
+
+    <View
+        android:layout_width="36dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="@dimen/space_16"
+        android:background="@color/rmpt_gold" />
+
+    <TextView
+        style="@style/RMPT.Text.Supporting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_12"
+        android:gravity="center"
+        android:text="@string/app_tagline"
+        android:textColor="@color/rmpt_dark_card_muted" />
+
+    <ProgressBar
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_marginTop="@dimen/space_40"
+        android:indeterminateTint="@color/rmpt_gold" />
+
+    <TextView
+        style="@style/RMPT.Text.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_12"
+        android:text="@string/splash_loading"
+        android:textColor="@color/rmpt_dark_card_soft" />
+</LinearLayout>

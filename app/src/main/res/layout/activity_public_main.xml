@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_warm_white"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/publicFragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/rmpt_public_border" />
+
+    <LinearLayout
+        android:id="@+id/publicBottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/public_nav_height"
+        android:background="@color/rmpt_surface"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/navPublicHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/public_home_title"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavPublicHome"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_home"
+                android:tint="@color/rmpt_green" />
+
+            <TextView
+                android:id="@+id/tvNavPublicHome"
+                style="@style/RMPT.Text.PublicNav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/public_home_title"
+                android:textColor="@color/rmpt_green" />
+
+            <View
+                android:id="@+id/indicatorPublicHome"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_gold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPublicKegiatan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/public_kegiatan_title"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavPublicKegiatan"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_kegiatan"
+                android:tint="@color/rmpt_text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNavPublicKegiatan"
+                style="@style/RMPT.Text.PublicNav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/public_kegiatan_title"
+                android:textColor="@color/rmpt_text_secondary" />
+
+            <View
+                android:id="@+id/indicatorPublicKegiatan"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_gold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPublicJadwal"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/public_jadwal_title"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavPublicJadwal"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_calendar"
+                android:tint="@color/rmpt_text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNavPublicJadwal"
+                style="@style/RMPT.Text.PublicNav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/public_jadwal_title"
+                android:textColor="@color/rmpt_text_secondary" />
+
+            <View
+                android:id="@+id/indicatorPublicJadwal"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_gold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPublicLaporan"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/public_laporan_title"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavPublicLaporan"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_report"
+                android:tint="@color/rmpt_text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNavPublicLaporan"
+                style="@style/RMPT.Text.PublicNav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/public_laporan_title"
+                android:textColor="@color/rmpt_text_secondary" />
+
+            <View
+                android:id="@+id/indicatorPublicLaporan"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_gold"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navPublicStruktur"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/public_struktur_title"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavPublicStruktur"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_structure"
+                android:tint="@color/rmpt_text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNavPublicStruktur"
+                style="@style/RMPT.Text.PublicNav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/public_struktur_title"
+                android:textColor="@color/rmpt_text_secondary" />
+
+            <View
+                android:id="@+id/indicatorPublicStruktur"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_gold"
+                android:visibility="invisible" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

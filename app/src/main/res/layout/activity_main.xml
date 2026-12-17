@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_background"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/rmpt_divider" />
+
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/bottom_nav_height"
+        android:background="@color/rmpt_surface"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/nav_home"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavHome"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_home"
+                android:tint="@color/rmpt_green" />
+
+            <TextView
+                android:id="@+id/tvNavHome"
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/nav_home"
+                android:textColor="@color/rmpt_green" />
+
+            <View
+                android:id="@+id/indicatorHome"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_green" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:contentDescription="@string/nav_profile"
+            android:focusable="true"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/space_6">
+
+            <ImageView
+                android:id="@+id/ivNavProfile"
+                android:layout_width="@dimen/icon_size"
+                android:layout_height="@dimen/icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_person"
+                android:tint="@color/rmpt_text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNavProfile"
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:text="@string/nav_profile"
+                android:textColor="@color/rmpt_text_secondary" />
+
+            <View
+                android:id="@+id/indicatorProfile"
+                android:layout_width="@dimen/nav_indicator_width"
+                android:layout_height="@dimen/nav_indicator_height"
+                android:layout_marginTop="@dimen/space_2"
+                android:background="@color/rmpt_green"
+                android:visibility="invisible" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

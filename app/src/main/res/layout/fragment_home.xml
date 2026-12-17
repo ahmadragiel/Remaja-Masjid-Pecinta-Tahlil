@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dashboardScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_background"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingTop="@dimen/space_16"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="@dimen/space_24">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="@string/app_full_name"
+                android:src="@drawable/logo_rmpt" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_10"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/RMPT.Text.CardTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/app_name" />
+
+                <TextView
+                    style="@style/RMPT.Text.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:text="@string/app_full_name" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/RMPT.Text.Supporting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_24"
+            android:text="@string/dashboard_greeting" />
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            style="@style/RMPT.Text.PageTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:text="Pengurus RMPT" />
+
+        <TextView
+            android:id="@+id/tvToday"
+            style="@style/RMPT.Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:text="" />
+
+        <LinearLayout
+            android:id="@+id/cardBalance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_20"
+            android:background="@drawable/bg_dark_card_interactive"
+            android:clickable="true"
+            android:focusable="true"
+            android:orientation="vertical"
+            android:padding="@dimen/space_20">
+
+            <TextView
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/dashboard_balance"
+                android:textColor="@color/rmpt_dark_card_muted" />
+
+            <TextView
+                android:id="@+id/tvBalance"
+                style="@style/RMPT.Text.PageTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:text="Rp0"
+                android:textColor="@color/rmpt_dark_card_text"
+                android:textSize="@dimen/text_amount" />
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="@dimen/space_12"
+                android:background="@color/rmpt_gold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_14"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/RMPT.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/dashboard_income"
+                        android:textColor="@color/rmpt_dark_card_soft" />
+
+                    <TextView
+                        android:id="@+id/tvTotalIncome"
+                        style="@style/RMPT.Text.CardTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:text="Rp0"
+                        android:textColor="@color/rmpt_dark_card_text" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/RMPT.Text.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/dashboard_expense"
+                        android:textColor="@color/rmpt_dark_card_soft" />
+
+                    <TextView
+                        android:id="@+id/tvTotalExpense"
+                        style="@style/RMPT.Text.CardTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_2"
+                        android:text="Rp0"
+                        android:textColor="@color/rmpt_dark_card_text" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="@string/dashboard_balance_hint"
+                android:textColor="@color/rmpt_dark_card_soft" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/RMPT.Text.SectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_24"
+            android:text="@string/dashboard_summary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_10"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:padding="@dimen/space_8">
+
+            <LinearLayout
+                android:id="@+id/summaryAnggota"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_summary_item"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:minHeight="64dp"
+                android:orientation="vertical"
+                android:padding="@dimen/space_8">
+
+                <TextView
+                    android:id="@+id/tvCountAnggota"
+                    style="@style/RMPT.Text.PageTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/rmpt_green"
+                    android:textSize="@dimen/text_screen_title" />
+
+                <TextView
+                    style="@style/RMPT.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dashboard_count_anggota" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center_vertical"
+                android:background="@color/rmpt_divider" />
+
+            <LinearLayout
+                android:id="@+id/summaryJamaah"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_summary_item"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:minHeight="64dp"
+                android:orientation="vertical"
+                android:padding="@dimen/space_8">
+
+                <TextView
+                    android:id="@+id/tvCountJamaah"
+                    style="@style/RMPT.Text.PageTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/rmpt_green"
+                    android:textSize="@dimen/text_screen_title" />
+
+                <TextView
+                    style="@style/RMPT.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dashboard_count_jamaah" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center_vertical"
+                android:background="@color/rmpt_divider" />
+
+            <LinearLayout
+                android:id="@+id/summaryKegiatan"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_summary_item"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:minHeight="64dp"
+                android:orientation="vertical"
+                android:padding="@dimen/space_8">
+
+                <TextView
+                    android:id="@+id/tvCountKegiatan"
+                    style="@style/RMPT.Text.PageTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="@color/rmpt_green"
+                    android:textSize="@dimen/text_screen_title" />
+
+                <TextView
+                    style="@style/RMPT.Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dashboard_count_kegiatan" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/RMPT.Text.SectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_24"
+            android:text="@string/dashboard_menu" />
+
+        <TextView
+            style="@style/RMPT.Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_2"
+            android:text="@string/dashboard_menu_hint" />
+
+        <TableLayout
+            android:id="@+id/modulesTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_6"
+            android:shrinkColumns="0,1"
+            android:stretchColumns="0,1">
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4">
+
+                <include
+                    android:id="@+id/tileAnggota"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_4"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/tileJamaah"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_4"
+                    android:layout_weight="1" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8">
+
+                <include
+                    android:id="@+id/tileKegiatan"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_4"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/tilePanitia"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_4"
+                    android:layout_weight="1" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8">
+
+                <include
+                    android:id="@+id/tilePeserta"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/space_4"
+                    android:layout_weight="1" />
+
+                <include
+                    android:id="@+id/tileKeuangan"
+                    layout="@layout/view_module_tile"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_4"
+                    android:layout_weight="1" />
+            </TableRow>
+        </TableLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_24"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/RMPT.Text.SectionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/dashboard_agenda" />
+
+            <TextView
+                android:id="@+id/btnSeeAllAgenda"
+                style="@style/RMPT.Text.Label"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/touch_target"
+                android:background="@drawable/bg_button_ghost"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:minWidth="@dimen/touch_target"
+                android:paddingStart="@dimen/space_12"
+                android:paddingEnd="@dimen/space_12"
+                android:text="@string/dashboard_see_all"
+                android:textColor="@color/rmpt_green" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/recentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_8"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/RMPT.Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_28"
+            android:gravity="center"
+            android:text="@string/app_tagline"
+            android:textColor="@color/rmpt_text_soft" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_warm_white"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/publicHeader"
+        layout="@layout/view_public_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        style="@style/RMPT.Text.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_padding"
+        android:layout_marginTop="@dimen/space_4"
+        android:layout_marginEnd="@dimen/screen_padding"
+        android:background="@drawable/bg_note_info"
+        android:drawableStart="@drawable/ic_info"
+        android:drawablePadding="@dimen/space_8"
+        android:drawableTint="@color/rmpt_green"
+        android:gravity="center_vertical"
+        android:padding="@dimen/space_12"
+        android:text="@string/public_struktur_note"
+        android:textColor="@color/rmpt_green" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPublicMembers"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingTop="@dimen/space_8"
+            android:paddingEnd="@dimen/screen_padding"
+            android:paddingBottom="@dimen/space_16"
+            android:scrollbars="vertical" />
+
+        <include
+            android:id="@+id/publicEmptyState"
+            layout="@layout/view_public_empty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

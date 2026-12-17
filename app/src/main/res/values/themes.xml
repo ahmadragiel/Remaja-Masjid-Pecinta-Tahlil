@@ -1,0 +1,28 @@
+<resources>
+    <style name="Theme.RMPT" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/rmpt_green</item>
+        <item name="android:colorControlNormal">@color/rmpt_green</item>
+        <item name="android:colorControlActivated">@color/rmpt_green</item>
+        <item name="android:colorControlHighlight">@color/rmpt_surface_green</item>
+        <item name="android:statusBarColor">@color/rmpt_background</item>
+        <item name="android:navigationBarColor">@color/rmpt_green_dark</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/rmpt_background</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.RMPT.Dialog</item>
+    </style>
+
+    <style name="Theme.RMPT.Splash" parent="Theme.RMPT">
+        <item name="android:statusBarColor">@color/rmpt_green</item>
+        <item name="android:navigationBarColor">@color/rmpt_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/rmpt_green</item>
+    </style>
+
+    <style name="Theme.RMPT.Dialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/rmpt_green</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+    </style>
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RMPT identity -->
+    <color name="rmpt_green">#075C46</color>
+    <color name="rmpt_green_forest">#0B7255</color>
+    <color name="rmpt_green_secondary">#16866A</color>
+    <color name="rmpt_green_dark">#043E2F</color>
+    <color name="rmpt_gold">#D5B45B</color>
+    <color name="rmpt_gold_soft">#F3E7C8</color>
+    <color name="rmpt_gold_light">#E8D29A</color>
+    <color name="rmpt_gold_deep">#7A5A17</color>
+
+    <!-- Surfaces -->
+    <color name="rmpt_background">#F7F8F3</color>
+    <color name="rmpt_surface">#FFFFFF</color>
+    <color name="rmpt_surface_green">#EAF3ED</color>
+    <color name="rmpt_surface_green_strong">#DCEBE3</color>
+    <color name="rmpt_logo_frame">#FFFDF7</color>
+    <color name="rmpt_warm_white">#FAF7EF</color>
+    <color name="rmpt_public_border">#E6DBC3</color>
+
+    <!-- Text -->
+    <color name="rmpt_text_primary">#18332B</color>
+    <color name="rmpt_text_secondary">#5C6B63</color>
+    <color name="rmpt_text_soft">#64746C</color>
+    <color name="rmpt_text_disabled">#AAB4AE</color>
+
+    <!-- Lines and states -->
+    <color name="rmpt_border">#DCE8E0</color>
+    <color name="rmpt_input_border">#7D9387</color>
+    <color name="rmpt_divider">#E8EFEA</color>
+    <color name="rmpt_white">#FFFFFF</color>
+    <color name="rmpt_scrim">#66000000</color>
+
+    <!-- Dark card -->
+    <color name="rmpt_dark_card_text">#FFFFFF</color>
+    <color name="rmpt_dark_card_muted">#D9EAE1</color>
+    <color name="rmpt_dark_card_soft">#CFE4DA</color>
+
+    <!-- Semantic -->
+    <color name="rmpt_success">#1F7A55</color>
+    <color name="rmpt_success_bg">#E5F2EA</color>
+    <color name="rmpt_warning">#8A5A00</color>
+    <color name="rmpt_warning_bg">#FFF4D6</color>
+    <color name="rmpt_error">#B4463F</color>
+    <color name="rmpt_error_bg">#FBEAE8</color>
+    <color name="rmpt_info">#2D5F8A</color>
+    <color name="rmpt_info_bg">#E8F1F8</color>
+
+    <!-- Backward-compatible aliases used by older resources -->
+    <color name="rmpt_cream">#F7F8F3</color>
+    <color name="rmpt_green_light">#EAF3ED</color>
+    <color name="rmpt_mint">#BFE6D3</color>
+    <color name="rmpt_text">#18332B</color>
+    <color name="rmpt_muted">#5C6B63</color>
+    <color name="rmpt_red">#B4463F</color>
+</resources>

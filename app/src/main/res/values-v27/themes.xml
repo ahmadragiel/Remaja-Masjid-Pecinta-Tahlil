@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.RMPT" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/rmpt_green</item>
+        <item name="android:colorControlNormal">@color/rmpt_green</item>
+        <item name="android:colorControlActivated">@color/rmpt_green</item>
+        <item name="android:colorControlHighlight">@color/rmpt_surface_green</item>
+        <item name="android:statusBarColor">@color/rmpt_background</item>
+        <item name="android:navigationBarColor">@color/rmpt_green_dark</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">@color/rmpt_background</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.RMPT.Dialog</item>
+    </style>
+</resources>

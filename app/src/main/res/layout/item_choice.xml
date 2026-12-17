@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/RMPT.Text.Body"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent"
+    android:ellipsize="end"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/control_height"
+    android:paddingStart="@dimen/space_14"
+    android:paddingEnd="@dimen/space_14"
+    android:singleLine="true" />

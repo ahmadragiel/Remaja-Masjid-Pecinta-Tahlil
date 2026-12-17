@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rmpt_warm_white"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_8"
+        android:paddingTop="@dimen/space_8"
+        android:paddingEnd="@dimen/space_16">
+
+        <ImageButton
+            android:id="@+id/btnPublicFinanceBack"
+            style="@style/RMPT.IconButton"
+            android:contentDescription="@string/action_back"
+            android:src="@drawable/ic_arrow_back"
+            android:tint="@color/rmpt_text_primary" />
+
+        <TextView
+            android:id="@+id/tvPublicFinanceTitle"
+            style="@style/RMPT.Text.ScreenTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_4"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingTop="@dimen/space_4"
+        android:paddingEnd="@dimen/screen_padding">
+
+        <TextView
+            android:id="@+id/tvPublicFinanceSubtitle"
+            style="@style/RMPT.Text.Supporting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/public_finance_detail_subtitle" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_dark_card"
+            android:orientation="vertical"
+            android:padding="@dimen/space_18">
+
+            <TextView
+                android:id="@+id/tvPublicFinanceSummaryLabel"
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/rmpt_dark_card_muted" />
+
+            <TextView
+                android:id="@+id/tvPublicFinanceTotal"
+                style="@style/RMPT.Text.PageTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:text="Rp0"
+                android:textColor="@color/rmpt_white"
+                android:textSize="@dimen/text_amount" />
+
+            <View
+                android:layout_width="32dp"
+                android:layout_height="2dp"
+                android:layout_marginTop="@dimen/space_10"
+                android:background="@color/rmpt_gold" />
+
+            <TextView
+                android:id="@+id/tvPublicFinanceCount"
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10"
+                android:textColor="@color/rmpt_dark_card_soft" />
+
+            <TextView
+                android:id="@+id/tvPublicFinancePeriod"
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:textColor="@color/rmpt_dark_card_soft" />
+
+            <TextView
+                style="@style/RMPT.Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10"
+                android:lineSpacingExtra="1dp"
+                android:text="@string/public_finance_note"
+                android:textColor="@color/rmpt_dark_card_soft" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/RMPT.Text.SectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_20"
+            android:text="@string/public_finance_transactions_section" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/space_8"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPublicFinance"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingTop="@dimen/space_4"
+            android:paddingEnd="@dimen/screen_padding"
+            android:paddingBottom="@dimen/space_16"
+            android:scrollbars="vertical" />
+
+        <include
+            android:id="@+id/publicFinanceEmpty"
+            layout="@layout/view_public_empty"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

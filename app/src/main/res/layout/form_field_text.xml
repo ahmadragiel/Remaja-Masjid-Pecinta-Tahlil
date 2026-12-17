@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_16"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvFieldLabel"
+        style="@style/RMPT.Text.Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/space_6" />
+
+    <EditText
+        android:id="@+id/etFieldValue"
+        style="@style/RMPT.EditText"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/control_height" />
+
+    <TextView
+        android:id="@+id/tvFieldNote"
+        style="@style/RMPT.Text.Helper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_5"
+        android:textColor="@color/rmpt_warning"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvFieldError"
+        style="@style/RMPT.Text.Error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_5"
+        android:visibility="gone" />
+</LinearLayout>

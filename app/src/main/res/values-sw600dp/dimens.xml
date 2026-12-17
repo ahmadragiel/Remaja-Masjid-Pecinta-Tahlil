@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">32dp</dimen>
+    <dimen name="text_page_title">26sp</dimen>
+    <dimen name="text_screen_title">22sp</dimen>
+    <dimen name="text_amount">30sp</dimen>
+    <dimen name="content_max_width">760dp</dimen>
+</resources>

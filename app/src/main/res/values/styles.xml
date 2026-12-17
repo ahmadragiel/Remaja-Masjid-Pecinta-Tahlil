@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Typography -->
+    <style name="RMPT.Text" parent="@android:style/TextAppearance.Material.Body1">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="RMPT.Text.PageTitle" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_page_title</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.ScreenTitle" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_screen_title</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.SectionTitle" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_section_title</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.CardTitle" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_card_title</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.Body" parent="RMPT.Text">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+    </style>
+
+    <style name="RMPT.Text.Supporting" parent="RMPT.Text">
+        <item name="android:textSize">@dimen/text_supporting</item>
+        <item name="android:textColor">@color/rmpt_text_secondary</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+    </style>
+
+    <style name="RMPT.Text.Caption" parent="RMPT.Text">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/rmpt_text_secondary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.Label" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.Helper" parent="RMPT.Text">
+        <item name="android:textSize">@dimen/text_helper</item>
+        <item name="android:textColor">@color/rmpt_text_secondary</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.Error" parent="RMPT.Text.Helper">
+        <item name="android:textColor">@color/rmpt_error</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="RMPT.Button" parent="@android:style/Widget.Material.Button">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:minWidth">@dimen/touch_target</item>
+        <item name="android:paddingStart">@dimen/space_16</item>
+        <item name="android:paddingEnd">@dimen/space_16</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="RMPT.Button.Primary" parent="RMPT.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+    </style>
+
+    <style name="RMPT.Button.Secondary" parent="RMPT.Button">
+        <item name="android:background">@drawable/bg_button_secondary</item>
+        <item name="android:textColor">@color/rmpt_green</item>
+    </style>
+
+    <style name="RMPT.Button.Danger" parent="RMPT.Button">
+        <item name="android:background">@drawable/bg_button_danger</item>
+        <item name="android:textColor">@color/rmpt_error</item>
+    </style>
+
+    <style name="RMPT.Button.Ghost" parent="RMPT.Button">
+        <item name="android:background">@drawable/bg_button_ghost</item>
+        <item name="android:textColor">@color/rmpt_green</item>
+    </style>
+
+    <style name="RMPT.IconButton" parent="@android:style/Widget.Material.ImageButton">
+        <item name="android:layout_width">@dimen/touch_target</item>
+        <item name="android:layout_height">@dimen/touch_target</item>
+        <item name="android:background">@drawable/bg_icon_button</item>
+        <item name="android:padding">@dimen/space_12</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <!-- Inputs -->
+    <style name="RMPT.EditText" parent="@android:style/Widget.Material.EditText">
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+        <item name="android:textColorHint">@color/rmpt_text_secondary</item>
+        <item name="android:minHeight">@dimen/control_height</item>
+        <item name="android:paddingStart">@dimen/space_14</item>
+        <item name="android:paddingEnd">@dimen/space_14</item>
+        <item name="android:paddingTop">@dimen/space_10</item>
+        <item name="android:paddingBottom">@dimen/space_10</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <!-- Cards and surfaces -->
+    <style name="RMPT.Card" parent="">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">@dimen/space_16</item>
+    </style>
+
+    <style name="RMPT.Card.Interactive">
+        <item name="android:background">@drawable/bg_card_interactive</item>
+        <item name="android:padding">@dimen/space_16</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <!-- Badges: text and background are always paired with a real status label. -->
+    <style name="RMPT.Badge" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_badge</item>
+        <item name="android:paddingStart">@dimen/space_8</item>
+        <item name="android:paddingEnd">@dimen/space_8</item>
+        <item name="android:paddingTop">@dimen/space_4</item>
+        <item name="android:paddingBottom">@dimen/space_4</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="RMPT.DialogTitle" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/rmpt_text_primary</item>
+    </style>
+
+    <style name="RMPT.DialogMessage" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/rmpt_text_secondary</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <!-- Public / warga visual language -->
+    <style name="RMPT.Text.HeroTitle" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/rmpt_white</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+    </style>
+
+    <style name="RMPT.Text.HeroBody" parent="RMPT.Text">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/rmpt_dark_card_muted</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="RMPT.Text.HeroEyebrow" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_badge</item>
+        <item name="android:textColor">@color/rmpt_gold_light</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Text.PublicNav" parent="RMPT.Text">
+        <item name="android:textSize">10sp</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <style name="RMPT.Text.PublicStat" parent="RMPT.Text">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_screen_title</item>
+        <item name="android:textColor">@color/rmpt_green</item>
+        <item name="android:lineSpacingExtra">0dp</item>
+    </style>
+
+    <style name="RMPT.Button.Cream" parent="RMPT.Button">
+        <item name="android:background">@drawable/bg_button_cream</item>
+        <item name="android:textColor">@color/rmpt_green_dark</item>
+    </style>
+
+    <style name="RMPT.Card.Public" parent="">
+        <item name="android:background">@drawable/bg_public_card</item>
+        <item name="android:padding">@dimen/space_16</item>
+    </style>
+</resources>
